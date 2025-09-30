@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vighnesh Bhosale | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Vighnesh Bhosale</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Welcome to My Portfolio</h2>
+      <p>I’m a passionate web developer focused on building clean and responsive websites.</p>
+      <button onclick="changeTheme()">Toggle Theme</button>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I’m Vighnesh Bhosale, a frontend developer who enjoys turning ideas into reality using code.</p>
+      <img src="profile.jpg" 
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-card">
+        
+        <h3>Project One</h3>
+        <p>A simple responsive landing page built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        
+        <h3>Project Two</h3>
+        <p>Interactive to-do list app with local storage support.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="return handleSubmit(event)">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Vighnesh Bhosale. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
